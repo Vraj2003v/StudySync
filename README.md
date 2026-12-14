@@ -24,7 +24,7 @@ A Django web app where University of Windsor students find real-time availabilit
 ---
 
 ## 📑 Contents
-[Overview](#-overview) · [Screenshots](#-screenshots) · [Course requirements](#-course-requirements) · [Features](#-features) · [Architecture](#-architecture) · [Data model](#-data-model) · [Booking flow](#-how-booking-stays-race-safe) · [Security](#-security) · [Project structure](#-project-structure) · [Run locally](#-run-locally) · [Production](#-production) · [Testing and CI](#-testing-and-ci) · [Team](#-team)
+[Overview](#-overview) · [Demo video](#-demo-video) · [Screenshots](#-screenshots) · [Course requirements](#-course-requirements) · [Features](#-features) · [Architecture](#-architecture) · [Data model](#-data-model) · [Booking flow](#-how-booking-stays-race-safe) · [Security](#-security) · [Project structure](#-project-structure) · [Run locally](#-run-locally) · [Production](#-production) · [Testing and CI](#-testing-and-ci) · [Team](#-team)
 
 ## 🎯 Overview
 Office hours live on separate department pages, study rooms are booked in another system, and nobody can see who is free. StudySync puts both in one searchable, bookable place.
@@ -35,6 +35,17 @@ Office hours live on separate department pages, study rooms are booked in anothe
 | 🎓 **Student** | Book with a review step, request approval, reschedule, cancel, join waitlists, message tutors, review sessions, save favourites, export to calendar |
 | 👩‍🏫 **Tutor** | Publish recurring availability, approve or decline requests, mark no-shows, add session notes, view analytics and export CSV |
 | 🛠 **Admin** | Full create, edit and delete on every model in the Django admin |
+
+## 🎬 Demo video
+<div align="center">
+
+[![Watch the StudySync demo](docs/demo/thumbnail.jpg)](docs/demo/StudySync_Bonus_Demo.mp4)
+
+**▶ Click to watch the 7 min 38 s walkthrough**
+
+</div>
+
+Guest browsing and search, login, booking and approval, notifications, reschedule and cancel, file upload, dark and light themes, and the tutor dashboard, all on the live site.
 
 ## 🖼 Screenshots
 | Explore and filter | Tutor profile and slots |
